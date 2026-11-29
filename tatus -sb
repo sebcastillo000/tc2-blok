@@ -1,0 +1,11 @@
+[33mcommit f1bb3b0d9ef2531e5707832689536d860abd50ec[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author:     Sebastián Valdez <sebcastillo000@gmail.com>
+AuthorDate: Sat Nov 28 17:49:37 2026 -0500
+Commit:     Sebastián Valdez <sebcastillo000@gmail.com>
+CommitDate: Sat Nov 28 17:49:37 2026 -0500
+
+    TC2: 4 gadgets en BLOK
+    
+    Texto que se escribe, Cifras, Galería que se arrastra (fotos en public/trabajos) y Preguntas frecuentes, con datos de BLOK.
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
